@@ -1,0 +1,5 @@
+.git
+data/real/bags
+data/results/monte_carlo
+figs
+**/__pycache__
